@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/536c283f-e215-4fcb-bff1-5589dfdb0740
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080d,50:0b2a35,100:00e5ff&height=230&section=header&text=Akash%20Pujar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20Builder%20%7C%20Full-Stack&descSize=18&descAlignY=60" width="100%" alt="Akash Pujar - Software Developer, AI Builder, Full-Stack" />
