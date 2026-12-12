@@ -1,27 +1,192 @@
-# 💫 About Me:
-Software Developer & AI Builder focused on shipping real, production-ready products.<br><br>Building scalable full-stack and AI systems, not just demos.<br><br>Passionate about clean code, strong UX, and real-world impact.<br><br>Turning ideas into working SaaS MVPs → production systems.<br><br>Always learning, always building, always improving
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080d,50:0b2a35,100:00e5ff&height=230&section=header&text=Akash%20Pujar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20Builder%20%7C%20Full-Stack&descSize=18&descAlignY=60" width="100%" alt="Akash Pujar - Software Developer, AI Builder, Full-Stack" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/redsky7.exe) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/akash-pujar-8411b7377) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akash.pujar9999@gmail.com) 
+<img src="./assets/hero-orbit.svg" width="110" alt="Animated orbiting code symbol" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=CodeWithAkash21&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=CodeWithAkash21&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithAkash21&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://github.com/CodeWithAkash21">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=760&height=50&lines=Software+Developer;AI+Builder;Full-Stack+Developer;Aspiring+AI+Product+Engineer;Shipping+projects%2C+not+just+tutorials" alt="Animated typing: Software Developer, AI Builder, Full-Stack Developer, Aspiring AI Product Engineer" />
+</a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=CodeWithAkash21&theme=shadow_red&no-frame=false&no-bg=false&margin-w=4)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=CodeWithAkash21&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="30" alt="" />&nbsp;About Me</h2>
 
----
-[![](https://visitcount.itsvg.in/api?id=CodeWithAkash21&icon=0&color=0)](https://visitcount.itsvg.in)
+<div align="center">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm a software developer who likes building production-ready applications, currently pursuing my **MCA**.
+I'm exploring **AI, Machine Learning, Generative AI and AI agents**, and turning them into full-stack products.
+My goal is to solve real-world problems with technology, and eventually build SaaS products of my own.
+
+> *"Don't just learn technology. Build something meaningful with it."*
+
+</div>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/icon-ai.svg" width="84" alt="Animated neural network icon" /><br />
+      <b>AI &amp; ML</b><br />
+      <sub>Machine Learning, GenAI<br />and AI agents</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/icon-web.svg" width="84" alt="Animated browser and chart icon" /><br />
+      <b>Full-Stack</b><br />
+      <sub>React, Next.js, Django,<br />Node.js, FastAPI</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/icon-rocket.svg" width="84" alt="Animated rocket icon" /><br />
+      <b>SaaS &amp; Product</b><br />
+      <sub>Automation and<br />product engineering</sub>
+    </td>
+  </tr>
+</table>
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="30" alt="" />&nbsp;Currently Building &amp; Exploring</h2>
+
+<div align="center">
+
+**MOONIX** for NASA Space Apps Challenge 2026 &nbsp;·&nbsp; AI-powered web apps with Django and ML &nbsp;·&nbsp; GenAI and AI agents &nbsp;·&nbsp; SaaS MVPs
+
+</div>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="30" alt="" />&nbsp;Tech Stack</h2>
+
+<p align="center"><sub>Grouped by category, not by proficiency. Most used across my repositories: Python, JavaScript and TypeScript.</sub></p>
+
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,js,ts,java,html,css&theme=dark" alt="Python, JavaScript, TypeScript, Java, HTML, CSS" /> <sub>+ SQL</sub></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind&theme=dark" alt="React, Next.js, Angular, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express&theme=dark" alt="Django, FastAPI, Flask, Node.js, Express" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,supabase,firebase&theme=dark" alt="PostgreSQL, MySQL, MongoDB, SQLite, Supabase, Firebase" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>AI &amp; Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,pandas,matplotlib&theme=dark" alt="TensorFlow, Scikit-learn, NumPy, Pandas, Matplotlib" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Cloud &amp; Deploy</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,gcp,vercel,netlify,cloudflare&theme=dark" alt="AWS, Google Cloud, Vercel, Netlify, Cloudflare" /></td>
+  </tr>
+</table>
+
+<details>
+  <summary align="center"><b>Tools &amp; creative tech (click to expand)</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,notion,ae,ps&theme=dark" alt="Git, GitHub, VS Code, NPM, Notion, After Effects, Photoshop" />
+    <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
+  </p>
+</details>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30" alt="" />&nbsp;Featured Projects</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-moon.svg" width="64" align="left" alt="Animated moon icon" />
+      <b><a href="https://moonix.earth" title="Open MOONIX live site">MOONIX</a></b><br />
+      Lunar landing-site navigation and visualization, built for NASA Space Apps Challenge 2026.<br />
+      <sub>React · TypeScript · Three.js</sub><br />
+      <a href="https://moonix.earth" title="Open MOONIX live site">Live site →</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-shield.svg" width="64" align="left" alt="Animated shield icon" />
+      <b><a href="https://github.com/CodeWithAkash21/real-time-fraud-detection-django-ml" title="View fraud detection repository">Real-Time Fraud Detection</a></b><br />
+      A Django web app integrated with a machine learning model to detect fraudulent transactions.<br />
+      <sub>Python · Django · Machine Learning</sub><br />
+      <a href="https://github.com/CodeWithAkash21/real-time-fraud-detection-django-ml" title="View fraud detection repository">Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-cart.svg" width="64" align="left" alt="Animated shopping cart icon" />
+      <b><a href="https://github.com/CodeWithAkash21/ecom-frontend" title="View e-commerce frontend repository">E-commerce Frontend</a></b><br />
+      The storefront side of my e-commerce project.<br />
+      <sub>JavaScript</sub><br />
+      <a href="https://github.com/CodeWithAkash21/ecom-frontend" title="View e-commerce frontend repository">Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-cart.svg" width="64" align="left" alt="Animated shopping cart icon" />
+      <b><a href="https://github.com/CodeWithAkash21/ecom-backend" title="View e-commerce backend repository">E-commerce Backend</a></b><br />
+      The backend that pairs with the e-commerce frontend.<br />
+      <sub>JavaScript</sub><br />
+      <a href="https://github.com/CodeWithAkash21/ecom-backend" title="View e-commerce backend repository">Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-qr.svg" width="64" align="left" alt="Animated QR code icon" />
+      <b><a href="https://github.com/CodeWithAkash21/qrcraft-pro" title="View QRCraft Pro repository">QRCraft Pro</a></b><br />
+      A QR code project built with TypeScript.<br />
+      <sub>TypeScript</sub><br />
+      <a href="https://github.com/CodeWithAkash21/qrcraft-pro" title="View QRCraft Pro repository">Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-shield.svg" width="64" align="left" alt="Animated shield icon" />
+      <b><a href="https://github.com/CodeWithAkash21/vaultguard" title="View VaultGuard repository">VaultGuard</a></b><br />
+      A TypeScript project. See the repository for details.<br />
+      <sub>TypeScript</sub><br />
+      <a href="https://github.com/CodeWithAkash21/vaultguard" title="View VaultGuard repository">Repository →</a>
+    </td>
+  </tr>
+</table>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ab/512.gif" width="30" alt="" />&nbsp;GitHub Stats</h2>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=CodeWithAkash21&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5ff&icon_color=ff3b5c&text_color=c9d1d9" alt="CodeWithAkash21 GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithAkash21&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9" alt="CodeWithAkash21 top languages" />
+
+<img src="https://streak-stats.demolab.com?user=CodeWithAkash21&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=FF3B5C&currStreakLabel=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="CodeWithAkash21 GitHub streak" />
+
+</div>
+
+<h2 align="center">Contribution Snake</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeWithAkash21/CodeWithAkash21/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeWithAkash21/CodeWithAkash21/output/github-snake.svg" />
+    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/CodeWithAkash21/CodeWithAkash21/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e7/512.gif" width="30" alt="" />&nbsp;Let's Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-pujar-8411b7377" title="Connect on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akash.pujar9999@gmail.com" title="Send me an email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/redsky7.exe" title="Follow on Instagram"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://moonix.earth" title="Visit MOONIX"><img src="https://img.shields.io/badge/MOONIX-05080D?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="MOONIX website" /></a>
+</p>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=CodeWithAkash21&style=flat-square&color=00e5ff&label=PROFILE+VIEWS" alt="Profile views counter" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0b2a35,100:05080d&height=120&section=footer" width="100%" alt="" />
+
+</div>
